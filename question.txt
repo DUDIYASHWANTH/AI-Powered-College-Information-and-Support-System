@@ -1,0 +1,81 @@
+🎓 SAMPLE QUESTIONS FOR TESTING YOUR COLLEGE AI ASSISTANT
+----------------------------------------------------------------------
+Here is a list of sample questions you can ask the chatbot. 
+They are categorized into the 10 college departments/sections.
+Simply copy any of these questions and paste them into the chat!
+
+1. 🎟️ ADMISSIONS
+- What is the TS EAMCET counseling code for Samskruti?
+- What are the B.Tech courses offered at the college?
+- How can I apply for admission under Management Quota (Category B)?
+- What documents are required during B.Tech admission counseling?
+- Can lateral entry students join the second year of B.Tech?
+
+2. 📚 ACADEMICS
+- What are the college timings?
+- What is the minimum attendance required to write semester exams?
+- What happens if my attendance falls below 65%?
+- Is uniform compulsory for all students?
+- Is carrying an ID card mandatory on campus?
+
+3. 🏫 DEPARTMENTS
+- Who is the HOD for CSE?
+- What B.Tech programs are offered in CSE department?
+- What are the major laboratories in the ECE department?
+- What software tools are taught to students in the Mechanical department?
+- What is the annual student intake in EEE department?
+
+4. 💼 PLACEMENTS
+- What is the highest salary package offered in placements?
+- Who are the top recruiters of the college?
+- What does the Campus Recruitment Training (CRT) program cover?
+- What is the average salary package for B.Tech graduates?
+- Are students with active backlogs eligible for placements?
+
+5. 🪙 SCHOLARSHIPS
+- Who is eligible for TS Government fee reimbursement?
+- How do I apply for the TS ePASS scholarship?
+- What documents are required for TS ePASS scholarship application?
+- Are Management Quota (Category B) students eligible for fee reimbursement?
+- What is the Pragati Scholarship Scheme?
+
+6. 🏢 HOSTEL
+- Does the college provide hostel facilities?
+- What is the annual fee for the college hostel?
+- Is Wi-Fi facility available in the hostel?
+- What is the quality of food in the hostel mess?
+- What are the hostel in-time rules for students?
+
+7. 📖 LIBRARY
+- What are the central library timings?
+- How many books can a B.Tech student borrow?
+- What is the fine for late return of library books?
+- Does the library have digital resources or e-journals?
+- What is the SC/ST Book Bank scheme?
+
+8. 📝 EXAMINATION
+- What are the minimum pass marks for external exams?
+- What is the grading system followed by JNTUH?
+- What is the process to apply for revaluation of exam papers?
+- What is a credit detention?
+- How can I check my exam results?
+
+9. 🎉 EVENTS
+- What is the annual cultural festival of the college?
+- Does the college organize a technical festival?
+- Are sports events organized at the campus?
+- What student clubs are available in the college?
+- Does the college have an NSS unit?
+
+10. 📞 CONTACT
+- What is the official address of Samskruti College of Engineering?
+- How can I reach the college by public transport?
+- What is the nearest railway station or metro station to the college?
+- What are the main contact numbers of the college administration?
+- Does the college have an anti-ragging helpline?
+----------------------------------------------------------------------
+💡 TIP FOR VIVA PRESENTATIONS:
+Show the examiner how the chatbot handles a question with a different phrasing 
+(e.g., instead of "What is the hostel fee?", ask "tell me about hostel charges" 
+or "what do I pay for hostel room?") to show off the Cosine Similarity 
+semantic matching capability!
